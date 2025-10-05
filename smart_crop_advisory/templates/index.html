@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌾 Smart Crop Advisory</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/index.css') }}"
+    />
+  </head>
+  <body>
+    <nav style="background: #2c3e50; padding: 10px">
+      <a
+        href="{{ url_for('index') }}"
+        style="color: white; margin-right: 20px; text-decoration: none"
+        >Home</a
+      >
+      <a
+        href="{{ url_for('login') }}"
+        style="color: white; text-decoration: none"
+        >Login</a
+      >
+      <a
+        href="{{ url_for('dashboard') }}"
+        style="color: white; margin-left: 20px; text-decoration: none"
+        >Dashboard</a
+      >
+      <a
+        href="{{ url_for('profile') }}"
+        style="color: white; text-decoration: none; margin-left: 20px"
+        >Profile</a
+      >
+      <a
+        href="{{ url_for('weather') }}"
+        style="color: white; text-decoration: none; margin-left: 20px"
+        >Weather</a
+      >
+    </nav>
+
+    <div class="container">
+      <h1>🌾 Welcome to Smart Crop Advisory</h1>
+      <p class="subtitle">
+        Get the best crop recommendations for your soil based on scientific
+        data.
+      </p>
+
+      <div class="actions">
+        <a href="{{ url_for('login') }}" class="btn btn-primary">Login</a>
+        <a href="{{ url_for('dashboard') }}" class="btn btn-secondary"
+          >Go to Dashboard</a
+        >
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="{{ url_for('static', filename='js/index.js') }}"
+    ></script>
+  </body>
+</html>

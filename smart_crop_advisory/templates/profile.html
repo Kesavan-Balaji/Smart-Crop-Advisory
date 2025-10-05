@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>👤 Profile - Smart Crop Advisory</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/profile.css') }}"
+    />
+  </head>
+  <body>
+    <nav>
+      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('profile') }}">Profile</a>
+      <a href="{{url_for('index')}}">Home</a>
+      <a href="{{url_for('login')}}">Login</a>
+    </nav>
+
+    <div class="container">
+      <h1>👤 Your Profile</h1>
+      <p class="subtitle">Manage your account and view details</p>
+
+      <div class="profile-card">
+        <div class="user-info">
+          <p><strong>Email:</strong> <span id="userEmail">Loading...</span></p>
+          <p><strong>Name:</strong> <span id="userName">Loading...</span></p>
+          <p><strong>UID:</strong> <span id="userUID">Loading...</span></p>
+        </div>
+        <button id="logoutBtn" class="btn btn-logout">Logout</button>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="{{ url_for('static', filename='js/profile.js') }}"
+    ></script>
+  </body>
+</html>

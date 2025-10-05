@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌾 Smart Crop Advisory - Login</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/login.css') }}"
+    />
+  </head>
+  <body>
+    <nav>
+      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('profile') }}">Profile</a>
+    </nav>
+
+    <div class="container">
+      <h1>🌾 Smart Crop Advisory</h1>
+      <p class="subtitle">Login to get crop recommendations</p>
+
+      <!-- Login & Signup -->
+      <div class="card" id="authSection">
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <button id="loginBtn" class="btn btn-primary">Login</button>
+        <button id="signupBtn" class="btn btn-primary">Sign Up</button>
+        <button id="googleBtn" class="btn btn-google">Login with Google</button>
+        <p id="authMessage"></p>
+      </div>
+
+      <!-- User Info after login -->
+      <div class="card hidden" id="userSection">
+        <h2>👤 Welcome!</h2>
+        <p><strong>Email:</strong> <span id="userEmail"></span></p>
+        <p><strong>Name:</strong> <span id="userName"></span></p>
+        <p><strong>UID:</strong> <span id="userUID"></span></p>
+        <button id="logoutBtn" class="btn btn-logout">Logout</button>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="{{ url_for('static', filename='js/login.js') }}"
+    ></script>
+  </body>
+</html>

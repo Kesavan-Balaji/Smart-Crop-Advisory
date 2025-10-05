@@ -1,0 +1,130 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+nav {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  gap: 25px;
+  background: rgba(20, 20, 20, 0.9);
+  padding: 15px 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+}
+
+nav a {
+  color: #ffe600;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #ff005c;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffe600;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #ff005c, 0 0 20px #ff005c;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: rgba(20, 0, 0, 0.7);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 15px #ff005c;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 0.9rem;
+}
+
+input::placeholder {
+  color: #ddd;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.btn-primary {
+  background: #43a047;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #388e3c;
+}
+
+.btn-google {
+  background: #db4437;
+  color: white;
+}
+
+.btn-google:hover {
+  background: #c33d2f;
+}
+
+.btn-logout {
+  background: #222;
+  color: #ff005c;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.btn-logout:hover {
+  box-shadow: 0 0 10px #ff005c;
+}
+
+.hidden {
+  display: none;
+}
+
+#authMessage {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #ffcccb;
+}
